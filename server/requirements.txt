@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+boto3
+mysql-connector-python
+bcrypt
+pycryptodome
+pillow
+pytesseract
+python-multipart
